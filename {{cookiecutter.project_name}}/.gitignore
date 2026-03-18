@@ -1,0 +1,6 @@
+workspace/*
+!workspace/.gitkeep
+!workspace/.gitignore
+!workspace/research/
+workspace/research/*
+!workspace/research/.gitkeep

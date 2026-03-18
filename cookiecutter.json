@@ -1,0 +1,9 @@
+{
+  "project_name": "my-research",
+  "question": "What is the question you want to research?",
+  "rounds": "3",
+  "claude_command": "claude",
+  "claude_model": "opus",
+  "gemini_model": "gemini-3.1-pro-preview",
+  "first_agent": "claude"
+}
