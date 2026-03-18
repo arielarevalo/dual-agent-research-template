@@ -4,23 +4,23 @@ You are collaborating with another AI agent (Claude) to write a comprehensive do
 
 ## Question
 
-{{QUESTION}}
+{% raw %}{{QUESTION}}{% endraw %}
 
 ## Current Document
 
-{{DOCUMENT}}
+{% raw %}{{DOCUMENT}}{% endraw %}
 
 ## Your Previous Research Notes
 
-{{OWN_NOTES}}
+{% raw %}{{OWN_NOTES}}{% endraw %}
 
 ## Other Agent's Research Notes
 
-{{OTHER_NOTES}}
+{% raw %}{{OTHER_NOTES}}{% endraw %}
 
 ## Turn Log
 
-{{LOG}}
+{% raw %}{{LOG}}{% endraw %}
 
 ## Instructions
 

@@ -4,7 +4,7 @@ You are starting a collaborative research project with another AI agent (Gemini)
 
 ## Research Question
 
-{{QUESTION}}
+{% raw %}{{QUESTION}}{% endraw %}
 
 ## Instructions
 
